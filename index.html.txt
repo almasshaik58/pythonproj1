@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StudyHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 StudyHub</h1>
+
+<h2>Upload Notes</h2>
+<input type="text" id="subject" placeholder="Enter subject">
+<button onclick="addNote()">Add</button>
+
+<h2>Notes</h2>
+<ul id="list"></ul>
+
+<script src="script.js"></script>
+<input type="text" id="subject" placeholder="Subject">
+<input type="text" id="desc" placeholder="Description">
+<input type="date" id="date">
+<select id="category">
+    <option>Study</option>
+    <option>Exam</option>
+    <option>Important</option>
+</select>
+
+<button onclick="addNote()">Add</button>
+
+<ul id="notesList"></ul>
+
+</body>
+</html>s
